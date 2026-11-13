@@ -1,0 +1,15 @@
+@nsobid-A4823D39BB21F39BF8AFF69AA00A5C0913E6EAFC
+# Trails in the Sky 2nd Chapter [01007A2027548000] v1.0.4
+
+@flag print_values
+@flag offset_shift 0x100
+
+// 43:18 Aspect Ratio
+
+@enabled
+0063725C C871DCF2 // movk x8, #0xe38e, lsl #32
+00637260 0803E8F2 // movk x8, #0x4018, lsl #48
+@stop
+
+@KeatonTheBot
+https://linktr.ee/keatonthebot

@@ -1,0 +1,15 @@
+@nsobid-A4823D39BB21F39BF8AFF69AA00A5C0913E6EAFC
+# Trails in the Sky 2nd Chapter [01007A2027548000] v1.0.4
+
+@flag print_values
+@flag offset_shift 0x100
+
+// Disable FXAA
+
+@enabled
+00741DF1 00000000 // Transparent
+00750A49 00000000 // Opaque
+@stop
+
+@KeatonTheBot
+https://linktr.ee/keatonthebot
